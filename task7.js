@@ -14,7 +14,7 @@ console.log("Includes 40k:", salaries.includes(40000));
 
 // Sample 2
 const nums = [10, 20, 30, 40];
-nums.forEach(n => console.log("Num:", n));
+nums.forEach(n => console.log("Num:", n*n));
 console.log("Squared:", nums.map(n => n * n));
 console.log("Greater than 15:", nums.filter(n => n > 15));
 console.log("Sum:", nums.reduce((a, b) => a + b, 0));

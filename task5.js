@@ -66,3 +66,11 @@ async function handleUserFetch(userId) {
 handleUserFetch(101); // Successful fetch
 
 handleUserFetch(0); // Failed fetch
+
+
+async function a(){
+  return 1;
+}
+
+const abc=  a()
+console.log(abc);

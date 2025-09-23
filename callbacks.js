@@ -1,12 +1,10 @@
 // Sample 1
-/*
 function fetchData(callback) {
   setTimeout(() => {
     callback("Data loaded");
   }, 2000);
 }
-  */
-
+  
 fetchData((result) => console.log("Callback 1:", result));
 
 // Sample 2
@@ -27,10 +25,3 @@ function sayBye(){
     console.log("Good bye");
 }
 greet ("Dev", sayBye);
-
-
-function fetchData(callback){
-  setTimeout(()=>{callback("Data loaded");},2000);
-}
-
-fetchData((result)=>console.log("Data:", result));

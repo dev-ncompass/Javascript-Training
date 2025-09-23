@@ -1,7 +1,7 @@
 // Sample 1
 const person = {
   name: "Dev",
-  greet: function () {
+  greet: function () { // object method
     console.log("Hello, " + this.name);
   },
 };

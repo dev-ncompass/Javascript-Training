@@ -17,6 +17,7 @@ function safeDivide(a, b) {
     if (b === 0) throw "Division by zero!";
     return a / b;
   } catch (e) {
+    console.log(e)
     return `Error: ${e}`;
   }
 }
