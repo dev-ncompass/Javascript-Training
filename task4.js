@@ -1,4 +1,4 @@
-// Sample 1
+// 1
 const person = {
   name: "Dev",
   greet: function () { // object method
@@ -7,11 +7,11 @@ const person = {
 };
 person.greet();
 
-// Sample 2 (Arrow function loses `this`)
+// 2 
 const person2 = {
   name: "Kaja",
   greet: () => {
-    console.log("Hello, " + this.name); // undefined in arrow
+    console.log("Hello, " + this.name);
   },
 };
 person2.greet();

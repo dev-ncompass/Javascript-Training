@@ -1,4 +1,4 @@
-// Sample 1
+
 const salaries = [30000, 40000, 50000, 60000];
 salaries.forEach(s => console.log("Salary:", s));
 console.log("10% hike:", salaries.map(s => s * 1.1));
@@ -12,7 +12,6 @@ console.log("Ascending:", [...salaries].sort((a, b) => a - b));
 console.log("Descending:", [...salaries].sort((a, b) => b - a));
 console.log("Includes 40k:", salaries.includes(40000));
 
-// Sample 2
 const nums = [10, 20, 30, 40];
 nums.forEach(n => console.log("Num:", n*n));
 console.log("Squared:", nums.map(n => n * n));

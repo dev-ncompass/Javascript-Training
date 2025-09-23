@@ -1,4 +1,4 @@
-// Sample 1
+//1
 function divideNumbers(a, b) {
   if (b === 0) throw new Error("Cannot divide by zero");
   return a / b;
@@ -11,7 +11,7 @@ try {
   console.error("Error:", err.message);
 }
 
-// Sample 2
+//2
 function safeDivide(a, b) {
   try {
     if (b === 0) throw "Division by zero!";

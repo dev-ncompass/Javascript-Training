@@ -1,4 +1,4 @@
-// Sample 1
+//1
 function fetchData(callback) {
   setTimeout(() => {
     callback("Data loaded");
@@ -7,7 +7,7 @@ function fetchData(callback) {
   
 fetchData((result) => console.log("Callback 1:", result));
 
-// Sample 2
+//2
 function getUser(callback) {
   setTimeout(() => {
     callback({ id: 1, name: "Alice" });
@@ -16,7 +16,7 @@ function getUser(callback) {
 
 getUser((user) => console.log("Callback 2:", user));
 
-//sample 3
+//3
 function greet(name, callback){
     console.log("Hello my name is " + name);
     callback();

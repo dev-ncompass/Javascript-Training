@@ -1,4 +1,4 @@
-// Sample 1
+// 1
 function syncExample() {
   console.log(1);
   console.log(2);
@@ -15,7 +15,7 @@ syncExample();
 asyncExample();
 
 
-// Sample 3: Synchronous
+// 2
 function sync(){
   console.log(1);
   console.log(2);
@@ -29,7 +29,7 @@ function async(){
 sync();
 async();
 
-// Sample 2
+// 3
 function syncLetters() {
   console.log("A");
   console.log("B");

@@ -12,9 +12,7 @@ const product = {
   }
 };
 
-// Convert to JSON string
 const jsonString = JSON.stringify(product);
 
-// Save to product.json
 fs.writeFileSync('product.json', jsonString);
 console.log("JSON saved to product.json");

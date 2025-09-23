@@ -1,12 +1,12 @@
 const xlsx = require('xlsx');
 const mysql = require('mysql2/promise');
 
-// STEP 1: Read test data from users.xlsx
+
 const workbook = xlsx.readFile('users.xlsx');
 const sheet = workbook.Sheets[workbook.SheetNames[0]]; //first sheet in the workbook
 const testData = xlsx.utils.sheet_to_json(sheet); // converts the sheet into an array of javascript objects.
 
-// STEP 2: Connect to MySQL and validate
+
 async function validateUsers() {
   const connection = await mysql.createConnection({
     host: 'localhost',

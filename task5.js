@@ -1,4 +1,4 @@
-// Sample 1: Promises
+//1. promises
 function getUserData(userId) {
   return new Promise((resolve) => {
     setTimeout(() => resolve(`User ${userId}: John Doe`), 2000);
@@ -7,7 +7,7 @@ function getUserData(userId) {
 
 getUserData(101).then(console.log);
 
-//sample 2
+//2
 function simulateUserFetch(userId) {
   return new Promise((resolve, reject) => {
     console.log("Status: Pending...");
@@ -18,18 +18,18 @@ function simulateUserFetch(userId) {
       } else {
         resolve(`Success: Fetched user ${userId}`);
       }
-    }, 2000); // Simulate 2-second delay
+    }, 2000); 
   });
 }
-simulateUserFetch(101) // successful fetch
+simulateUserFetch(101) 
   .then((result) => console.log(result))
   .catch((error) => console.error(error));
 
-simulateUserFetch(0) // Failed fetch
+simulateUserFetch(0) 
   .then((result) => console.log(result))
   .catch((error) => console.error(error));
 
-// Sample 3: Async/Await
+// 3. Async/Await
 async function fetchUser(userId) {
   return new Promise((resolve) => {
     setTimeout(() => resolve(`User ${userId}: Jane Smith`), 2000);
@@ -40,7 +40,6 @@ async function fetchUser(userId) {
   console.log(await fetchUser(102));
 })();
 
-// Sample 4
 function simulateUserFetch(userId) {
   return new Promise((resolve, reject) => {
     console.log("Status: Pending...");
@@ -51,7 +50,7 @@ function simulateUserFetch(userId) {
       } else {
         resolve(`Success: Fetched user ${userId}`);
       }
-    }, 2000); // Simulate 2-second delay
+    }, 2000); 
   });
 }
 
@@ -63,9 +62,9 @@ async function handleUserFetch(userId) {
     console.error(error);
   }
 }
-handleUserFetch(101); // Successful fetch
+handleUserFetch(101); 
 
-handleUserFetch(0); // Failed fetch
+handleUserFetch(0); 
 
 
 async function a(){
